@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="FlyRank AI Banner" width="100%" />
+  <img src="https://internship.flyrank.ai/assets/flyrank-wordmark-onDark.svg" alt="FlyRank AI Banner" width="100%" />
 </p>
 
 # FlyRank AI - Backend Engineering Internship
