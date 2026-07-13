@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="FlyRank AI Banner" width="100%" />
+</p>
+
 # FlyRank AI - Backend Engineering Internship
 
 > Backend engineering internship at FlyRank AI — building scalable APIs and backend systems.
